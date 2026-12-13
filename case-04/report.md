@@ -30,7 +30,7 @@ authentication (compauth) failed.
   - Empty Return-Path and missing Message-ID point to a bulk-mailing tool
   - Warning emoji in display name and the recipient's address in the subject to create urgency
 
-![Headers](screenshots/case4-headers.png)
+![Headers](screenshots/case4-header.png)
 
 ## URL Analysis
 - **Short link:** hxxps://bit[.]ly/4bG5RTW
