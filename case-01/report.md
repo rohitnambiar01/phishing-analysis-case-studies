@@ -43,7 +43,7 @@ the victim's email address to harvest their password. All email authentication c
   A hosting IP connecting to a government mail server supports the compromised-account theory.
   (Reputation data current as of Dec 2026; the email dates from Jun 2023.)
 
-![VirusTotal](screenshots/04-virustotal.png)
+![VirusTotal](screenshots/case1-virustotal.png)
 ![URLScan history](screenshots/03-urlscan.png)
 ![URLScan DNS error](screenshots/03b-urlscan-scan.png)
 ![AbuseIPDB](screenshots/02-abuseipdb.png)
