@@ -44,10 +44,10 @@ the victim's email address to harvest their password. All email authentication c
   (Reputation data current as of Dec 2026; the email dates from Jun 2023.)
 
 ![VirusTotal](screenshots/case1-virustotal.png)
-![URLScan history](screenshots/03-urlscan.png)
-![URLScan DNS error](screenshots/03b-urlscan-scan.png)
-![AbuseIPDB](screenshots/02-abuseipdb.png)
-![WHOIS](screenshots/05-whois.png)
+![URLScan history](screenshots/case1-urlscan.png)
+![URLScan DNS error](screenshots/case1-urlscanprivate.png)
+![AbuseIPDB](screenshots/case1-abuseipdb.png)
+![WHOIS](screenshots/case1-whois.png)
 
 ## IOCs (defanged)
 | Type | Value |
